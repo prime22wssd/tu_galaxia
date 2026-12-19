@@ -287,7 +287,7 @@ const up=e=>{
   const one=pts.size==1;pts.delete(e.pointerId);if(!pts.size)drag=false;
   if(one&&tp&&Math.hypot(e.clientX-tp.x,e.clientY-tp.y)<10&&Date.now()-tp.t<500)tap(e.clientX,e.clientY);
 };
-document.getElementById('go').addEventListener('click',()=>{document.getElementById('i').classList.add('o')});
+document.getElementById('go').addEventListener('click',()=>{document.getElementById('i').classList.add('o');document.getElementById('musica').play()});
 let dead=false,alive=1,busy=false,tries=0;
 const Q=document.getElementById('q'),QT=document.getElementById('qt'),AB=document.getElementById('as'),FL=document.getElementById('fl'),YS=document.getElementById('ys'),NO=document.getElementById('no');
 function say(t,ms){clearTimeout(mt);m.textContent=t;m.classList.add('s');if(ms)mt=setTimeout(()=>m.classList.remove('s'),ms)}
